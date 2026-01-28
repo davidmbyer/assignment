@@ -1,0 +1,187 @@
+/* Step 3: Basic styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header and Navigation */
+header {
+  background-color: #222;
+  color: #fff;
+  padding: 1rem 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 1rem;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Step 4: Portfolio Sections */
+
+/* About Me */
+#about-me {
+  padding: 2rem;
+  text-align: center;
+}
+
+#about-me h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Projects */
+#projects {
+  padding: 2rem;
+}
+
+#projects h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+#projects article {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  padding: 1rem;
+}
+
+#projects figure {
+  margin: 0;
+}
+
+#projects img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* Skills */
+#skills {
+  padding: 2rem;
+  background-color: #eee;
+}
+
+#skills h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+#skills ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0;
+}
+
+#skills li {
+  margin: 0.5rem 1rem;
+  position: relative;
+  padding-left: 20px;
+}
+
+#skills li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #007acc;
+}
+
+/* Contact Form */
+#contact {
+  padding: 2rem;
+}
+
+#contact h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+input, textarea {
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background-color: #007acc;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005f99;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Step 5: Responsive Design */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #projects article {
+    margin: 1rem 0;
+  }
+
+  #skills ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Step 6: Cross-browser compatibility (vendor prefixes) */
+button {
+  -webkit-transition: background-color 0.3s ease;
+  -moz-transition: background-color 0.3s ease;
+  -o-transition: background-color 0.3s ease;
+  transition: background-color 0.3s ease;
+}
